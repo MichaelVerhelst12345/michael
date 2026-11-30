@@ -1,0 +1,36 @@
+/* A small reset so the page starts consistently. Leave these three rules. */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; line-height: 1.6; color: #172554; background: #ffffff; }
+img { max-width: 100%; height: auto; }
+
+/* Your palette. Change the values, then use the variables below. */
+:root {
+  --accent: #1f5a73;
+  --accent-soft: #dce8ee;
+}
+
+/* Your styles start here. */
+header {
+  display: flex;
+  justify-content: space-between;
+  background: var(--accent-soft);
+}
+
+.panel {
+  padding: 1rem;
+  border: 2px solid var(--accent);
+}
+
+label {
+  display: block;
+}
+
+@media (max-width: 40rem) {
+  header {
+    flex-direction: column;
+  }
+}
+
+input, select, button { max-width: 100%; }
+nav { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; }
+header, main, footer { padding: 0 1rem; }
